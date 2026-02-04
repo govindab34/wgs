@@ -91,15 +91,15 @@ tools:
 # BWA Alignment Parameters
 # -------------------------
 # -Y flag enables soft clipping for supplementary alignments
-# -K parameter sets chunk size (50M for memory constraint)
+# -K parameter sets chunk size (200M optimized for 100GB memory)
 bwa:
   use_soft_clipping: true
-  chunk_size: 50000000
+  chunk_size: 200000000
 
 # Picard Parameters
 # -----------------
 picard:
-  max_records_in_ram: 5000000
+  max_records_in_ram: 20000000
   validation_stringency: "SILENT"
   use_threading: true
 
